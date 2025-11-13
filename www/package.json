@@ -1,0 +1,22 @@
+{
+  "name": "asocoap",
+  "version": "1.0.0",
+  "description": "asocoap",
+  "main": "gulpfile.js",
+  "scripts": {
+    "dev": "gulp"
+  },
+  "author": "Hector arana",
+  "license": "ISC",
+  "devDependencies": {
+    "glob": "^11.0.1",
+    "gulp": "^5.0.0",
+    "gulp-sass": "^6.0.0",
+    "gulp-terser": "^2.1.0",
+    "sass": "^1.83.1",
+    "sharp": "^0.33.5"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1"
+  }
+}
